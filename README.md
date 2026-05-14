@@ -8,7 +8,11 @@ An immersive and animated website for a premium cocktail bar experience, built w
 
 > A fully animated cocktail bar website with dynamic transitions, smooth scroll animations, and an engaging user experience showcasing cocktails, menu, and contact information.
 
-*(Preview video or demo link can be added here)*
+
+
+
+
+
 
 ---
 
